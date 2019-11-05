@@ -1,0 +1,1 @@
+[Zyrouge Development](https://dev.zyrouge.tech) • [Zyrouge Bots](https://bots.zyrouge.tech) • [Support Server](https://discord.gg/8KV5zCg)
