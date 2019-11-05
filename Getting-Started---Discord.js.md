@@ -15,7 +15,7 @@ Welcome to the Tutorial on getting started with Discord.js.
 * Head over to [Developer Page](https://discordapp.com/developers/applications/).
 * Create a New Application.
 * Create a **Bot User** in the Bot Option in App Settings Tab.
-* Invite the Bot. Create one at https://discordapi.com/permissions.html or the App Settings itself.
+* Invite the Bot. Create one at [here](https://discordapi.com/permissions.html) or the App Settings itself.
 
 ### Now initiate a NPM Project by using the Below code.
 
