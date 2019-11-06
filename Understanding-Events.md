@@ -1,4 +1,4 @@
-# Zyrouge Development
+# Zyrouge Development {docsify-ignore}
 
 Welcome to the Tutorial on Understanding Discord.js Events.
 
@@ -36,7 +36,7 @@ client.on("guildMemberAdd", (member) => {
 });
 ```
 
-* Example:
+## Example
 
 ```js
 client.on("messageDelete", (message) => {
@@ -44,9 +44,14 @@ client.on("messageDelete", (message) => {
 });
 ```
 
-It maybe Difficult to Understand but try it will be Easy once understood!
+It maybe Difficult to Understand but it will be Easy once understood!
 
-## An Full Source Code can be Found [here](https://github.com/zyrouge/jellybeanbot)
-## [Click to join Zyrouge Development Server](https://discord.gg/8KV5zCg)
-## Invite our Best Bot [Xtal to your Server](https://xtal.zyrouge.tech)
-## [Offical Website of Me](https://zyrouge.tech)
+## Useful Links
+
+An Full Source Code can be Found [here](https://github.com/zyrouge/jellybeanbot)
+
+[Click to join Zyrouge Development Server](https://discord.gg/8KV5zCg)
+
+Invite our Best Bot [Xtal to your Server](https://xtal.zyrouge.tech)
+
+[Offical Website of Me](https://zyrouge.tech)
