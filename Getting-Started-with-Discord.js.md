@@ -1,4 +1,4 @@
- # Zyrouge Development
+# Zyrouge Development {docsify-ignore}
 
 Welcome to the Tutorial on getting started with Discord.js.
 
@@ -8,7 +8,7 @@ Welcome to the Tutorial on getting started with Discord.js.
 
 **Know Basics of [Discord.js](https://discord.js.org/)**
 
-## Steps
+## Steps {docsify-ignore}
 
 ### Create an Bot App
 
@@ -75,9 +75,9 @@ client.login("putyourtokenhere");
 node index.js
 ```
 
-## Now you have Successfully created a Bot and the Bot is Online.
+## Now you have Successfully created a Bot and the Bot is Online. {docsify-ignore}
 
-## Final Code:
+## Final Code
 
 ```js
 const Discord = require("discord.js");
@@ -85,8 +85,12 @@ const client = new Discord.Client();
 
 client.login("putyourtokenhere");
 ```
+## Useful Links
 
-## An Full Source Code can be Found [here](https://github.com/zyrouge/jellybeanbot)
-## [Click to join Zyrouge Development Server](https://discord.gg/8KV5zCg)
-## Invite our Best Bot [Xtal to your Server](https://xtal.zyrouge.tech)
-## [Offical Website of Me](https://zyrouge.tech)
+An Full Source Code can be Found [here](https://github.com/zyrouge/jellybeanbot)
+
+[Click to join Zyrouge Development Server](https://discord.gg/8KV5zCg)
+
+Invite our Best Bot [Xtal to your Server](https://xtal.zyrouge.tech)
+
+[Offical Website of Me](https://zyrouge.tech)
